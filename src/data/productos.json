@@ -1,0 +1,41 @@
+[
+    {
+        "id": 1,
+        "nombre": "Coca-Cola 500ml",
+        "precio": 1000,
+        "proveedor": "Coca-Cola inc.",
+        "stock":100,
+        "tipo": "Bebida",
+        "imagen": "https://www.coca-cola.com/content/dam/onexp/cl/es/brands/coca-cola/General-Card-Coca-Cola-Original.jpg/width1960.jpg"
+    },
+
+    {
+        "id": 2,
+        "nombre": "Sprite 500ml",
+        "precio": 1000,
+        "proveedor": "Coca-Cola inc.",
+        "stock":100,
+        "tipo": "Bebida",
+        "imagen": "https://www.coca-cola.com/content/dam/onexp/bo/es/brands/sprite/new/sprite-bo.jpg/width1960.jpg"
+    },
+
+    {
+        "id": 3,
+        "nombre": "Sprite Sin Azúcar 500ml",
+        "precio": 1000,
+        "proveedor": "Coca-Cola inc.",
+        "stock":100,
+        "tipo": "Bebida",
+        "imagen": "https://www.coca-cola.com/content/dam/onexp/bo/es/brands/sprite/new/sprite-sin-azucares-bo.jpg/width1960.jpg"
+    },
+
+    {
+        "id": 4,
+        "nombre": "Sprite Sin Azúcar 2L",
+        "precio": 1000,
+        "proveedor": "Coca-Cola inc.",
+        "stock":100,
+        "tipo": "Bebida",
+        "imagen": "https://www.coca-cola.com/content/dam/onexp/bo/es/brands/sprite/new/sprite_sin_azucar_2l.jpg/width1960.jpg"
+    }
+]
